@@ -1,5 +1,13 @@
 # AMAN
-
+I have successfully completed the task of developing the Aman app using Flutter.
+The app is a complete online store with a simple and user-friendly design.
+It features a professional splash screen upon launch.
+Email login.
+A page showcasing products in an organized manner.
+A favorites page for saving user preferences.
+A detailed page for each product.
+A user profile page.
+An in-app checkout page.
 A new Flutter project.
 
 ## Getting Started
